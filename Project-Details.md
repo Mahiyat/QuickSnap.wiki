@@ -10,7 +10,7 @@
 ### Title 
 **_QuickSnap_**
 
-##Overview of the project. 
+# Overview of the project. 
 Quick Snap! A two player version of the classic Snap card game... hit when the rank of the top cards match.
 
 # Assets
