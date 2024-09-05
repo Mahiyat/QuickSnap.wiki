@@ -14,10 +14,10 @@
 
 
 
-**Project Flow Screens and Flow**<br>
+# Project Flow Screens and Flow
 ![Project Flow](resources/images/project-flow.png)
 
-**Usage**
+# Usage
 * To play card game
 * For entertainment purpose
 * Good for time passing
