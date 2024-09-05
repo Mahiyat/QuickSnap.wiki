@@ -15,7 +15,11 @@
 
 ##Overview of the project. 
 ***
-
+# Assets
+### Images:
+* Team.jpg 
+* project-flow.jpg
+* Quicksnap.jpg
 
 # Project Flow Screens and Flow
 ![Project Flow](resources/images/project-flow.png)
