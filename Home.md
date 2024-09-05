@@ -3,7 +3,11 @@
 ***
 
 ##  Team and Title Details
-***
+--------------------------
+### Team member:
+* Mahiyat Tanzim(360)
+* Snigdha Rahman(359)
+* S.I.M Adnan(378)
 
 
 
