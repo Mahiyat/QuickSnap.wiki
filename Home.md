@@ -19,3 +19,6 @@
 * To play card game
 * For entertainment purpose
 * Good for time passing
+
+# UI
+![UI image](resources/images/quicksnap.png)
