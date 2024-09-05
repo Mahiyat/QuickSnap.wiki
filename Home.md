@@ -1,5 +1,16 @@
 # Welcome to the QuickSnap wiki! <br>
+
+***
+
 ##  Team and Title Details
+--------------------------
+### Team member:
+* Mahiyat Tanzim(360)
+* Snigdha Rahman(359)
+* S.I.M Adnan(378)
+### Title 
+
+
 
 **Project Flow Screens and Flow**<br>
 ![Project Flow](resources/images/project-flow.png)
