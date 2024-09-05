@@ -1,2 +1,9 @@
-Welcome to the QuickSnap wiki!
+Welcome to the QuickSnap wiki! <br>
+
+**Project Flow Screens and Flow**
 ![Project Flow](resources/images/project-flow.png)
+
+**Usage**
+* To play card game
+* For entertainment purpose
+* Good for time passing
