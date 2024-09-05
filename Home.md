@@ -11,7 +11,10 @@
 
 ![Team work](resources/images/Team.jpg)
 ### Title 
+**_QuickSnap_**
 
+##Overview of the project. 
+***
 
 
 # Project Flow Screens and Flow
